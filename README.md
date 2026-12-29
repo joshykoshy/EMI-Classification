@@ -1,5 +1,7 @@
 # EMI-Classification
 
+![EMI Classification: telling Wi-Fi, Bluetooth and electronics noise apart](docs/cover.png)
+
 > Automated machine learning framework for detecting and classifying unintentional Electromagnetic Interference (EMI) in indoor university office environments using physical feature extraction and $k$-NN classification.
 
 ---
